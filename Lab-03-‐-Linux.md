@@ -7,5 +7,3 @@ Three commands I explored:
 2 - killall is a command that allows you to terminate all processes by a desired name. Which if you ask me is just a faster way doing the true purpose of Window's task manager. That being closing all instances of Chrome when I want my RAM back. 
 
 3 - Package manager is one command that goes by different names depending on the distribution, "apt install" in Debian, "yum install" in Redhat/Fedora, and my favorite "pacman" in Arch. Package manager is what allows you to install packages to your system via the command line. 
-
-Note to Joe Eastman: Joe I'm going to be completely honest I have no clue what the point of this lab was besides connecting Rocky to wk01 and using a ton of commands that for the most part I felt didn't do much of anything. So I am very sorry if I did a poor job explaining it since outside of connecting to wk01 I wasn't quite sure what was going on. 
